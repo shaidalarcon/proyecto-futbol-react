@@ -1,5 +1,5 @@
 import { Route, Routes } from "react-router-dom";
-import { Box, Flex } from "@chakra-ui/react"; // 1. Importamos Box y Flex
+import { Box, Flex } from "@chakra-ui/react";
 import Home from "./pages/Home";
 import Teams from "./pages/Teams";
 import TeamDetail from "./pages/TeamDetail";
